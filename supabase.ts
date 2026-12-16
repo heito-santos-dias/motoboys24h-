@@ -1,8 +1,22 @@
 import { createClient } from '@supabase/supabase-js'
 
-const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
-const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
+const clean = (v: unknown) => String(v ?? '').trim().replace(/^["']+|["']+$/g, '')
 
-export const configured = Boolean(url && key)
+function toOrigin(u: string): string {
+  try {
+    const parsed = new URL(u)
+    return parsed.protocol === 'https:' ? parsed.origin : ''
+  } catch {
+    return ''
+  }
+}
 
-export const supabase = createClient(url || 'https://placeholder.supabase.co', key || 'placeholder-key')
+const url = toOrigin(clean(import.meta.env.VITE_SUPABASE_URL))
+const key = clean(import.meta.env.VITE_SUPABASE_ANON_KEY)
+
+export const configured = Boolean(url) && key.length > 20
+
+export const supabase = createClient(
+  configured ? url : 'https://placeholder.supabase.co',
+  configured ? key : 'placeholder-key'
+)
