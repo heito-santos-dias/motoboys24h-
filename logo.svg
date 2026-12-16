@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Motoboys 24H">
+  <rect width="512" height="512" rx="112" fill="#111111"/>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#FFB300" stroke-width="10" stroke-dasharray="4 18" stroke-linecap="round" opacity=".55"/>
+  <rect x="64" y="388" width="384" height="8" rx="4" fill="#FFB300" opacity=".9"/>
+  <circle cx="148" cy="334" r="52" fill="#111" stroke="#FFFFFF" stroke-width="14"/>
+  <circle cx="148" cy="334" r="14" fill="#FFB300"/>
+  <circle cx="376" cy="334" r="52" fill="#111" stroke="#FFFFFF" stroke-width="14"/>
+  <circle cx="376" cy="334" r="14" fill="#FFB300"/>
+  <path d="M148 334 L214 262 L296 262 L334 300 L376 334" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M296 262 L346 236 L376 238" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M376 238 L372 334" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <rect x="196" y="270" width="104" height="34" rx="14" fill="#FFB300"/>
+  <circle cx="394" cy="234" r="10" fill="#FFB300"/>
+  <path d="M236 256 L268 190 L300 190 L322 238 L346 236" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="304" cy="154" r="26" fill="#FFFFFF"/>
+  <path d="M278 154 a26 26 0 0 1 52 0 z" fill="#FFB300"/>
+  <rect x="306" y="150" width="28" height="12" rx="6" fill="#111"/>
+  <rect x="190" y="150" width="84" height="84" rx="12" fill="#FFB300" stroke="#111" stroke-width="6"/>
+  <rect x="190" y="150" width="84" height="22" rx="10" fill="#FF8F00"/>
+  <path d="M206 202 h52 M206 218 h34" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <text x="256" y="466" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="52" fill="#FFFFFF">MOTOBOYS <tspan fill="#FFB300">24H</tspan></text>
+</svg>
