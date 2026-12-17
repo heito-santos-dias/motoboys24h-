@@ -22,8 +22,16 @@
             '<p style="color:#a1a1aa">Tire um print desta tela e envie para o suporte.</p></div>'
         }
       }
-      window.addEventListener('error', function (e) { mostrarErro(e.message) })
-      window.addEventListener('unhandledrejection', function (e) { mostrarErro(e.reason && e.reason.message ? e.reason.message : e.reason) })
+      window.addEventListener('error', function (e) {
+        var t = e.target && (e.target.src || e.target.href)
+        mostrarErro((e.message || 'Falha ao carregar arquivo') + (t ? ' ' + t : e.filename ? ' (' + e.filename + ')' : ''))
+      }, true)
+      window.addEventListener('unhandledrejection', function (e) {
+        mostrarErro(e.reason && e.reason.message ? e.reason.message : e.reason)
+      })
+      setTimeout(function () {
+        mostrarErro('O app não carregou e nenhum erro foi registrado. Pode ser uma versão antiga guardada no navegador.')
+      }, 5000)
     </script>
   </head>
   <body>
