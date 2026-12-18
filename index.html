@@ -11,28 +11,6 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="description" content="Motoboys 24H: corridas de entrega em tempo real" />
     <title>Motoboys 24H</title>
-    <script>
-      function mostrarErro(m) {
-        var r = document.getElementById('root')
-        if (r && !r.children.length) {
-          r.innerHTML =
-            '<div style="font:14px system-ui,sans-serif;padding:24px;color:#fff;background:#111;min-height:100vh">' +
-            '<b style="color:#FFB300;font-size:18px">Erro ao abrir o app</b>' +
-            '<p style="word-break:break-word;margin-top:12px">' + String(m).replace(/</g, '&lt;') + '</p>' +
-            '<p style="color:#a1a1aa">Tire um print desta tela e envie para o suporte.</p></div>'
-        }
-      }
-      window.addEventListener('error', function (e) {
-        var t = e.target && (e.target.src || e.target.href)
-        mostrarErro((e.message || 'Falha ao carregar arquivo') + (t ? ' ' + t : e.filename ? ' (' + e.filename + ')' : ''))
-      }, true)
-      window.addEventListener('unhandledrejection', function (e) {
-        mostrarErro(e.reason && e.reason.message ? e.reason.message : e.reason)
-      })
-      setTimeout(function () {
-        mostrarErro('O app não carregou e nenhum erro foi registrado. Pode ser uma versão antiga guardada no navegador.')
-      }, 5000)
-    </script>
   </head>
   <body>
     <div id="root"></div>
